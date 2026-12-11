@@ -450,6 +450,33 @@
       </div>
     </div>
   </sc-if>
+  <!-- phone-only action bar: reserve, or order delivery from a branch -->
+  <div class="mbar" aria-label="{{ txt.reserve }} · {{ txt.delivery }}" role="group">
+    <a class="cta red" href="{{ barReserveUrl }}" data-umami-event="reserve">{{ txt.reserve }}</a>
+    <sc-if value="{{ anyDelivery }}" hint-placeholder-val="{{ false }}">
+      <button type="button" class="cta ghost" onClick="{{ openOrder }}" aria-haspopup="dialog" data-umami-event="order-sheet">{{ txt.delivery }}</button>
+    </sc-if>
+  </div>
+  <sc-if value="{{ orderOpen }}" hint-placeholder-val="{{ false }}">
+    <div class="dmodal osheet" onClick="{{ closeOrder }}">
+      <div class="dcard" role="dialog" aria-modal="true" aria-labelledby="otitle">
+        <div class="dbody">
+          <h2 id="otitle">{{ txt.delivery }}</h2>
+          <sc-for list="{{ orderLocations }}" as="ol" hint-placeholder-count="3">
+            <div class="obranch">
+              <h3>{{ ol.short }}</h3>
+              <div class="dlv">
+                <sc-for list="{{ ol.dlv }}" as="dv" hint-placeholder-count="3">
+                  <a class="pill dlvlink" href="{{ dv.url }}" target="_blank" rel="noopener" data-umami-event="delivery-{{ dv.app }}">{{ dv.name }}<span aria-hidden="true"> ↗</span></a>
+                </sc-for>
+              </div>
+            </div>
+          </sc-for>
+        </div>
+        <button type="button" class="dclose" onClick="{{ closeOrder }}" aria-label="{{ ui.close }}">×</button>
+      </div>
+    </div>
+  </sc-if>
   <footer>
     <div class="wrap fwrap">
       <div class="fcols">
@@ -589,6 +616,7 @@ class Component extends DCLogic {
     window.addEventListener('hashchange', this._onHashChange);
     this._closeLang = (e) => {
       if (e.type === 'keydown' && e.key === 'Escape' && this.state.dish) { this.setState({ dish: null }); return; }
+      if (e.type === 'keydown' && e.key === 'Escape' && this.state.orderOpen) { this.setState({ orderOpen: false }); return; }
       if (!this.state.langOpen) return;
       if (e.type === 'keydown' ? e.key === 'Escape' : !e.target.closest('.langdd')) this.setState({ langOpen: false });
     };
@@ -944,6 +972,11 @@ class Component extends DCLogic {
       dishPics: dish.hasPhoto ? [{ src: dish.photo, alt: dish.name }] : [],
       menuReserveUrl: 'reservation.html?branch=' + encodeURIComponent((this.locationData.find(l => l.slug === loc) || {}).short || ''),
       locations,
+      orderLocations: locations.filter(l => l.hasDelivery), anyDelivery: locations.some(l => l.hasDelivery),
+      orderOpen: !!this.state.orderOpen,
+      openOrder: () => this.setState({ orderOpen: true }),
+      closeOrder: (e) => { if (e && e.target && e.target.closest && e.target.closest('.dcard') && !e.target.closest('.dclose')) return; this.setState({ orderOpen: false }); },
+      barReserveUrl: this.state.tab === 'menu' ? 'reservation.html?branch=' + encodeURIComponent((this.locationData.find(l => l.slug === loc) || {}).short || '') : 'reservation.html',
       news, hasNews: news.length > 0, noNews: news.length === 0, jobs, hasJobs: jobs.length > 0, noJobs: jobs.length === 0,
       tabAnim, img,
       // Editable text lives in content/site.json → text.<key>.{vi,en,ja}.
