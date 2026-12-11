@@ -64,5 +64,15 @@
       <span class="url">mugiramen.netlify.app/?branch=phan-chu-trinh</span>
     </section>
   </main>
+  <script>
+    // qr.html?branch=<slug> shows (and prints) only that branch's card.
+    (function () {
+      var b = new URLSearchParams(location.search).get('branch');
+      if (!b || !/^[a-z-]+$/.test(b)) return;
+      var keep = document.querySelector('img[src="assets/qr/menu-' + b + '.svg"]');
+      if (!keep) return;
+      document.querySelectorAll('.card').forEach(function (c) { if (!c.contains(keep)) c.remove(); });
+    })();
+  </script>
 </body>
 </html>
