@@ -576,7 +576,7 @@
           {
             "id": "ramen-tonkotsu-shoyu-toku",
             "featured": true,
-            "photo": "menu_pictures/TOKU%20TONKOTSU%20SHOYU%20RAMEN.jpeg",
+            "photo": "assets/menu/toku-tonkotsu-shoyu-ramen.jpg",
             "nameEn": "Tokusei Tonkotsu Shoyu Ramen",
             "nameVi": "Tokusei Tonkotsu Shoyu Ramen",
             "nameJp": "特製豚骨醤油ラーメン",
@@ -586,7 +586,7 @@
           },
           {
             "id": "ramen-tonkotsu-shoyu",
-            "photo": "menu_pictures/tonkotsu%20shoyu%20ramen.png",
+            "photo": "assets/menu/tonkotsu-shoyu-ramen.jpg",
             "nameEn": "Tonkotsu Shoyu Ramen",
             "nameVi": "Tonkotsu Shoyu Ramen",
             "nameJp": "豚骨醤油ラーメン",
@@ -596,7 +596,7 @@
           },
           {
             "id": "ramen-tonkotsu-miso-toku",
-            "photo": "menu_pictures/TOKU%20TONKOTSU%20MISO%20RAMEN.jpeg",
+            "photo": "assets/menu/toku-tonkotsu-miso-ramen.jpg",
             "nameEn": "Tokusei Tonkotsu Miso Ramen",
             "nameVi": "Tokusei Tonkotsu Miso Ramen",
             "nameJp": "特製豚骨味噌ラーメン",
@@ -606,7 +606,7 @@
           },
           {
             "id": "ramen-tonkotsu-miso",
-            "photo": "menu_pictures/TONKOTSU%20MISO%20RAMEN.jpeg",
+            "photo": "assets/menu/tonkotsu-miso-ramen.jpg",
             "nameEn": "Tonkotsu Miso Ramen",
             "nameVi": "Tonkotsu Miso Ramen",
             "nameJp": "豚骨味噌ラーメン",
@@ -616,7 +616,7 @@
           },
           {
             "id": "ramen-wafu-tonkotsu-toku",
-            "photo": "menu_pictures/TOKU%20WAFU%20TONKOTSU%20%20RAMEN.jpeg",
+            "photo": "assets/menu/toku-wafu-tonkotsu-ramen.jpg",
             "nameEn": "Tokusei Wafu Tonkotsu Ramen",
             "nameVi": "Tokusei Wafu Tonkotsu Ramen",
             "nameJp": "特製和風豚骨ラーメン",
@@ -626,7 +626,7 @@
           },
           {
             "id": "ramen-wafu-tonkotsu",
-            "photo": "menu_pictures/WAFU%20TONKOTSU%20RAMEN.jpeg",
+            "photo": "assets/menu/wafu-tonkotsu-ramen.jpg",
             "nameEn": "Wafu Tonkotsu Ramen",
             "nameVi": "Wafu Tonkotsu Ramen",
             "nameJp": "和風豚骨ラーメン",
@@ -636,7 +636,7 @@
           },
           {
             "id": "ramen-tantan-toku",
-            "photo": "menu_pictures/TOKU%20TANTAN%20RAMEN.jpeg",
+            "photo": "assets/menu/toku-tantan-ramen.jpg",
             "nameEn": "Toku Tantan Ramen",
             "nameVi": "Toku Tantan Ramen",
             "nameJp": "特担々麺",
@@ -646,7 +646,7 @@
           },
           {
             "id": "ramen-tantan",
-            "photo": "menu_pictures/TAN%20TAN%20RAMEN.jpeg",
+            "photo": "assets/menu/tan-tan-ramen.jpg",
             "nameEn": "Tantan Ramen",
             "nameVi": "Tantan Ramen",
             "nameJp": "担々麺",
@@ -656,7 +656,7 @@
           },
           {
             "id": "ramen-miso-toku",
-            "photo": "menu_pictures/TOKU%20MISO%20RAMEN.jpeg",
+            "photo": "assets/menu/toku-miso-ramen.jpg",
             "nameEn": "Toku Miso Ramen",
             "nameVi": "Toku Miso Ramen",
             "nameJp": "特味噌ラーメン",
@@ -666,7 +666,7 @@
           },
           {
             "id": "ramen-miso",
-            "photo": "menu_pictures/Miso%20Ramen.jpg",
+            "photo": "assets/menu/miso-ramen.jpg",
             "nameEn": "Miso Ramen",
             "nameVi": "Miso Ramen",
             "nameJp": "味噌ラーメン",
@@ -676,7 +676,7 @@
           },
           {
             "id": "ramen-shoyu-toku",
-            "photo": "menu_pictures/toku%20shoyu%20ramen.jpeg",
+            "photo": "assets/menu/toku-shoyu-ramen.jpg",
             "nameEn": "Toku Shoyu Ramen",
             "nameVi": "Toku Shoyu Ramen",
             "nameJp": "特醤油ラーメン",
@@ -686,7 +686,7 @@
           },
           {
             "id": "ramen-shoyu",
-            "photo": "menu_pictures/SHOYU%20RAMEN.jpeg",
+            "photo": "assets/menu/shoyu-ramen.jpg",
             "nameEn": "Shoyu Ramen",
             "nameVi": "Shoyu Ramen",
             "nameJp": "醤油ラーメン",
@@ -696,7 +696,7 @@
           },
           {
             "id": "ramen-shio-toku",
-            "photo": "menu_pictures/TOKU%20SHIO%20RAMEN.jpeg",
+            "photo": "assets/menu/toku-shio-ramen.jpg",
             "nameEn": "Toku Shio Ramen",
             "nameVi": "Toku Shio Ramen",
             "nameJp": "特塩ラーメン",
@@ -706,7 +706,7 @@
           },
           {
             "id": "ramen-shio",
-            "photo": "menu_pictures/Shio%20Ramen%20.jpeg",
+            "photo": "assets/menu/shio-ramen.jpg",
             "nameEn": "Shio Ramen",
             "nameVi": "Shio Ramen",
             "nameJp": "塩ラーメン",
@@ -716,7 +716,7 @@
           },
           {
             "id": "ramen-cold-sesame-shoyu",
-            "photo": "menu_pictures/M%C3%8C%20RAMEN%20L%E1%BA%A0NH%20V%E1%BB%8A%20SHOYU_M%C3%88.jpg",
+            "photo": "assets/menu/mi-ramen-lanh-vi-shoyu-me.jpg",
             "nameVi": "Mỳ Ramen Lạnh vị Xốt Mè/vị Shoyu",
             "nameEn": "Cold Ramen with Sesame/Shoyu Sauce",
             "nameJp": "冷やし中華ごまだれ/醤油",
@@ -726,7 +726,7 @@
           },
           {
             "id": "ramen-tsukemen",
-            "photo": "menu_pictures/WAFU%20TONKOTSU%20TSUKEMEN.jpg",
+            "photo": "assets/menu/wafu-tonkotsu-tsukemen.jpg",
             "nameVi": "Mỳ Chấm",
             "nameEn": "Wafu Tonkotsu Tsukemen",
             "nameJp": "和風豚骨つけ麺",
@@ -736,7 +736,7 @@
           },
           {
             "id": "ramen-mazesoba",
-            "photo": "menu_pictures/MAZE%20SOBA.jpg",
+            "photo": "assets/menu/maze-soba.jpg",
             "nameVi": "Mỳ Trộn",
             "nameEn": "Japanese Mixed Noodles",
             "nameJp": "混ぜ蕎麦",
@@ -756,7 +756,7 @@
           {
             "id": "sashimi-mixed-special",
             "featured": true,
-            "photo": "menu_pictures/SASHIMI%20T%E1%BB%94NG%20H%E1%BB%A2P%20%C4%90%E1%BA%B6C%20BI%E1%BB%86T.JPG",
+            "photo": "assets/menu/sashimi-tong-hop-dac-biet.jpg",
             "nameVi": "Sashimi Tổng Hợp Đặc Biệt",
             "nameEn": "Special Mixed Sashimi",
             "nameJp": "特刺身盛り合わせ",
@@ -771,36 +771,36 @@
           },
           {
             "id": "sashimi-mix6",
-            "photo": "menu_pictures/SASHIMI%20MIX%206.jpg",
+            "photo": "assets/menu/sashimi-mix-6.jpg",
             "nameVi": "Sashimi Mix 6",
             "nameEn": "Sashimi Mix 6",
             "nameJp": "刺身盛り合わせ6種",
             "price": "450.000₫",
             "at": {
               "phan-chu-trinh": {
-                "photo": "menu_pictures/SASHIMI%20MIX%206%20-%20PHAN%20CHU%20TRINH.JPG"
+                "photo": "assets/menu/sashimi-mix-6-phan-chu-trinh.jpg"
               },
               "mon-city": {
-                "photo": "menu_pictures/SASHIMI%20MIX%206%20M%E1%BB%B8%20%C4%90%C3%8CNH.JPG"
+                "photo": "assets/menu/sashimi-mix-6-my-dinh.jpg"
               }
             }
           },
           {
             "id": "sashimi-mix4",
-            "photo": "menu_pictures/SASHIMI%20MIX%204.jpg",
+            "photo": "assets/menu/sashimi-mix-4.jpg",
             "nameVi": "Sashimi Mix 4",
             "nameEn": "Sashimi Mix 4",
             "nameJp": "刺身盛り合わせ4種",
             "price": "369.000₫",
             "at": {
               "phan-chu-trinh": {
-                "photo": "menu_pictures/SASHIMI%20MIX%204%20PCT.jpg"
+                "photo": "assets/menu/sashimi-mix-4-pct.jpg"
               }
             }
           },
           {
             "id": "sashimi-otoro",
-            "photo": "menu_pictures/SASHIMI%20B%E1%BB%A4NG%20C%C3%81%20NG%E1%BB%AA%20V%C3%82Y%20XANH.JPG",
+            "photo": "assets/menu/sashimi-bung-ca-ngu-vay-xanh.jpg",
             "nameVi": "Sashimi Bụng Cá Ngừ Vây Xanh",
             "nameEn": "Fatty Tuna Belly Sashimi",
             "nameJp": "本まぐろ大トロ刺身",
@@ -813,7 +813,7 @@
           },
           {
             "id": "sashimi-salmon-belly",
-            "photo": "menu_pictures/Sashimi%20b%E1%BB%A5ng%20c%C3%A1%20h%E1%BB%93i.png",
+            "photo": "assets/menu/sashimi-bung-ca-hoi.jpg",
             "nameVi": "Sashimi Bụng Cá Hồi",
             "nameEn": "Salmon Belly Sashimi",
             "nameJp": "トロサーモン刺身",
@@ -821,7 +821,7 @@
           },
           {
             "id": "sashimi-salmon",
-            "photo": "menu_pictures/%20Sashimi%20c%C3%A1%20h%E1%BB%93i.png",
+            "photo": "assets/menu/sashimi-ca-hoi.jpg",
             "nameVi": "Sashimi Cá Hồi",
             "nameEn": "Salmon Sashimi",
             "nameJp": "サーモン刺身",
@@ -829,7 +829,7 @@
           },
           {
             "id": "sashimi-nishin-egg",
-            "photo": "menu_pictures/Sashimi%20c%C3%A1%20tr%C3%ADch%20%C3%A9p%20tr%E1%BB%A9ng.JPG",
+            "photo": "assets/menu/sashimi-ca-trich-ep-trung.jpg",
             "nameVi": "Sashimi Cá Trích Ép Trứng",
             "nameEn": "Nishin-with-egg Sashimi",
             "nameJp": "子持ちニシン刺身",
@@ -837,7 +837,7 @@
           },
           {
             "id": "sashimi-surf-clam",
-            "photo": "menu_pictures/%20Sashimi%20s%C3%B2%20%C4%91%E1%BB%8F.png",
+            "photo": "assets/menu/sashimi-so-do.jpg",
             "nameVi": "Sashimi Sò Đỏ",
             "nameEn": "Surf Clam Sashimi",
             "nameJp": "ホッキ刺身",
@@ -845,7 +845,7 @@
           },
           {
             "id": "sashimi-scallop",
-            "photo": "menu_pictures/SSM%20c%E1%BB%93i%20%C4%91i%E1%BB%87p.jpg",
+            "photo": "assets/menu/ssm-coi-diep.jpg",
             "nameVi": "Sashimi Sò Điệp",
             "nameEn": "Scallop Sashimi",
             "nameJp": "ホタテ刺身",
@@ -853,7 +853,7 @@
           },
           {
             "id": "sashimi-tuna",
-            "photo": "menu_pictures/SASHIMI%20C%C3%81%20NG%E1%BB%AA.JPG",
+            "photo": "assets/menu/sashimi-ca-ngu.jpg",
             "nameVi": "Sashimi Cá Ngừ",
             "nameEn": "Tuna Sashimi",
             "nameJp": "マグロ刺身",
@@ -861,7 +861,7 @@
           },
           {
             "id": "sashimi-swordfish",
-            "photo": "menu_pictures/SASHIMI%20C%C3%81%20KI%E1%BA%BEM.JPG",
+            "photo": "assets/menu/sashimi-ca-kiem.jpg",
             "nameVi": "Sashimi Cá Kiếm",
             "nameEn": "Swordfish Sashimi",
             "nameJp": "メカジキ刺身",
@@ -874,7 +874,7 @@
           },
           {
             "id": "sashimi-octopus",
-            "photo": "menu_pictures/SSM%20b%E1%BA%A1ch%20tu%E1%BB%99c.jpg",
+            "photo": "assets/menu/ssm-bach-tuoc.jpg",
             "nameVi": "Sashimi Bạch Tuộc",
             "nameEn": "Octopus Sashimi",
             "nameJp": "タコ刺身",
@@ -882,7 +882,7 @@
           },
           {
             "id": "sashimi-oyster",
-            "photo": "menu_pictures/SASHIMI%20H%C3%80U.JPG",
+            "photo": "assets/menu/sashimi-hau.jpg",
             "nameVi": "Sashimi Hàu Nhật",
             "nameEn": "Oyster Sashimi",
             "nameJp": "カキ刺身",
@@ -901,7 +901,7 @@
         "dishes": [
           {
             "id": "sushi-set-a",
-            "photo": "menu_pictures/SUSHI%20T%E1%BB%94NG%20H%E1%BB%A2P%20A.JPG",
+            "photo": "assets/menu/sushi-tong-hop-a.jpg",
             "nameVi": "Sushi Tổng Hợp A",
             "nameEn": "Sushi Tổng Hợp A",
             "nameJp": "寿司盛り合わせA",
@@ -909,7 +909,7 @@
           },
           {
             "id": "sushi-set-b",
-            "photo": "menu_pictures/SUSHI%20T%E1%BB%94NG%20H%E1%BB%A2P%20B.JPG",
+            "photo": "assets/menu/sushi-tong-hop-b.jpg",
             "nameVi": "Sushi Tổng Hợp B",
             "nameEn": "Sushi Tổng Hợp B",
             "nameJp": "寿司盛り合わせB",
@@ -917,7 +917,7 @@
           },
           {
             "id": "sushi-maki-salmon",
-            "photo": "menu_pictures/C%C6%A0M%20CU%E1%BB%98N%20C%C3%81%20H%E1%BB%92I.jpg",
+            "photo": "assets/menu/com-cuon-ca-hoi.jpg",
             "nameVi": "Cơm Cuộn Cá Hồi",
             "nameEn": "Salmon Maki Sushi",
             "nameJp": "サーモンの巻き寿司",
@@ -925,7 +925,7 @@
           },
           {
             "id": "sushi-maki-tuna",
-            "photo": "menu_pictures/C%C6%A0M%20CU%E1%BB%98N%20C%C3%81%20NG%E1%BB%AA.jpg",
+            "photo": "assets/menu/com-cuon-ca-ngu.jpg",
             "nameVi": "Cơm Cuộn Cá Ngừ",
             "nameEn": "Tuna Maki Sushi",
             "nameJp": "マグロの巻き寿司",
@@ -933,7 +933,7 @@
           },
           {
             "id": "sushi-nigiri-scallop",
-            "photo": "menu_pictures/SUSHI%20C%E1%BB%92I%20%C4%90I%E1%BB%86P.jpg",
+            "photo": "assets/menu/sushi-coi-diep.jpg",
             "nameVi": "Sushi Sò Điệp",
             "nameEn": "Scallop Sushi",
             "nameJp": "ホタテ寿司",
@@ -941,7 +941,7 @@
           },
           {
             "id": "sushi-nigiri-nishin",
-            "photo": "menu_pictures/SUSHI%20C%C3%81%20TR%C3%8DCH%20%C3%89P%20TR%E1%BB%A8NG.jpg",
+            "photo": "assets/menu/sushi-ca-trich-ep-trung.jpg",
             "nameVi": "Sushi Cá Trích Ép Trứng",
             "nameEn": "Nishin-with-egg Sushi",
             "nameJp": "子持ちニシン寿司",
@@ -949,7 +949,7 @@
           },
           {
             "id": "sushi-nigiri-eel",
-            "photo": "menu_pictures/SUSHI%20L%C6%AF%C6%A0N.jpg",
+            "photo": "assets/menu/sushi-luon.jpg",
             "nameVi": "Sushi Lươn Nhật",
             "nameEn": "Eel Sushi",
             "nameJp": "うなぎ寿司",
@@ -957,7 +957,7 @@
           },
           {
             "id": "sushi-nigiri-salmon",
-            "photo": "menu_pictures/%20sushi%20c%C3%A1%20h%E1%BB%93i%20.jpg",
+            "photo": "assets/menu/sushi-ca-hoi.jpg",
             "nameVi": "Sushi Cá Hồi",
             "nameEn": "Salmon Sushi",
             "nameJp": "サーモン寿司",
@@ -965,7 +965,7 @@
           },
           {
             "id": "sushi-nigiri-tuna",
-            "photo": "menu_pictures/Sushi%20c%C3%A1%20ng%E1%BB%AB.jpg",
+            "photo": "assets/menu/sushi-ca-ngu.jpg",
             "nameVi": "Sushi Cá Ngừ",
             "nameEn": "Tuna Sushi",
             "nameJp": "マグロ寿司",
@@ -973,7 +973,7 @@
           },
           {
             "id": "sushi-nigiri-octopus",
-            "photo": "menu_pictures/%20sushi%20b%E1%BA%A1ch%20tu%E1%BB%99c%20.jpg",
+            "photo": "assets/menu/sushi-bach-tuoc.jpg",
             "nameVi": "Sushi Bạch Tuộc",
             "nameEn": "Octopus Sushi",
             "nameJp": "タコ寿司",
@@ -981,7 +981,7 @@
           },
           {
             "id": "sushi-nigiri-tamago",
-            "photo": "menu_pictures/sushi%20tr%E1%BB%A9ng.jpg",
+            "photo": "assets/menu/sushi-trung.jpg",
             "nameVi": "Sushi Trứng Ngọt",
             "nameEn": "Tamago Sushi",
             "nameJp": "玉子寿司",
@@ -989,7 +989,7 @@
           },
           {
             "id": "sushi-gunkan-wakame",
-            "photo": "menu_pictures/GUNKAN%20RONG%20BI%E1%BB%82N%20TR%E1%BB%98N%20M%C3%88.JPG",
+            "photo": "assets/menu/gunkan-rong-bien-tron-me.jpg",
             "nameVi": "Gunkan Rong Biển Trộn Mè",
             "nameEn": "Goma Wakame Gunkan",
             "nameJp": "ごま和え海藻軍艦",
@@ -997,7 +997,7 @@
           },
           {
             "id": "sushi-gunkan-crab",
-            "photo": "menu_pictures/GUNKAN%20TR%E1%BB%A8NG%20CUA.JPG",
+            "photo": "assets/menu/gunkan-trung-cua.jpg",
             "nameVi": "Gunkan Trứng Cua",
             "nameEn": "Egg Crab Gunkan",
             "nameJp": "カニ卵軍艦",
@@ -1005,7 +1005,7 @@
           },
           {
             "id": "sushi-gunkan-seafood",
-            "photo": "menu_pictures/GUNKAN%20H%E1%BA%A2I%20S%E1%BA%A2N.JPG",
+            "photo": "assets/menu/gunkan-hai-san.jpg",
             "nameVi": "Gunkan Hải Sản Tổng Hợp",
             "nameEn": "Mixed Seafood Gunkan",
             "nameJp": "海鮮ミックス軍艦",
@@ -1013,7 +1013,7 @@
           },
           {
             "id": "sushi-gunkan-eel",
-            "photo": "menu_pictures/GUNKAN%20L%C6%AF%C6%A0N.JPG",
+            "photo": "assets/menu/gunkan-luon.jpg",
             "nameVi": "Gunkan Lươn Nhật",
             "nameEn": "Eel Gunkan",
             "nameJp": "うなぎ軍艦",
@@ -1037,7 +1037,7 @@
           },
           {
             "id": "roll-salmon",
-            "photo": "menu_pictures/%E3%82%B5%E3%83%BC%E3%83%A2%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%AB_C%C6%A1m%20cu%E1%BB%99n%20ph%E1%BB%A7%20c%C3%A1%20h%E1%BB%93i_Salmon%20roll%20140k.jpg",
+            "photo": "assets/menu/com-cuon-phu-ca-hoi-salmon-roll-140k.jpg",
             "nameVi": "Cơm Cuộn Phủ Cá Hồi",
             "nameEn": "Salmon Roll",
             "nameJp": "サーモンロール",
@@ -1045,7 +1045,7 @@
           },
           {
             "id": "roll-seafood-mix",
-            "photo": "menu_pictures/C%C6%A0M%20CU%E1%BB%98N%20H%E1%BA%A2I%20S%E1%BA%A2N.JPG",
+            "photo": "assets/menu/com-cuon-hai-san.jpg",
             "nameVi": "Cơm Cuộn Hải Sản Tổng Hợp",
             "nameEn": "Mixed Seafood Roll",
             "nameJp": "海鮮ミックスロール",
@@ -1058,7 +1058,7 @@
           },
           {
             "id": "roll-avocado",
-            "photo": "menu_pictures/C%C6%A1m%20cu%E1%BB%99n%20ph%E1%BB%A7%20b%C6%A1.png",
+            "photo": "assets/menu/com-cuon-phu-bo.jpg",
             "nameVi": "Cơm Cuộn Phủ Bơ",
             "nameEn": "Avocado Roll",
             "nameJp": "アボカドロール",
@@ -1066,7 +1066,7 @@
           },
           {
             "id": "roll-mixed-eel-crab-avocado",
-            "photo": "menu_pictures/C%C6%A0M%20CU%E1%BB%98N%20L%C6%AF%C6%A0N%20CUA%20B%C6%A0.jpg",
+            "photo": "assets/menu/com-cuon-luon-cua-bo.jpg",
             "nameVi": "Cơm Cuộn Tổng Hợp Lươn Cua Bơ",
             "nameEn": "Mixed Sushi Roll (Eel, Crab, Avocado…)",
             "nameJp": "ミックスの海苔巻き（鰻、蟹、アボカドなど）",
@@ -1081,7 +1081,7 @@
           },
           {
             "id": "roll-california",
-            "photo": "menu_pictures/C%C6%A1m%20cu%E1%BB%99n%20ph%E1%BB%A7%20tr%E1%BB%A9ng%20c%C3%A1.png",
+            "photo": "assets/menu/com-cuon-phu-trung-ca.jpg",
             "nameVi": "Cơm Cuộn Phủ Trứng Cá",
             "nameEn": "California Roll",
             "nameJp": "カリフォルニアロール",
@@ -1100,11 +1100,12 @@
               "phan-chu-trinh": {
                 "hidden": true
               }
-            }
+            },
+            "photo": "assets/menu/com-cuon-tom-chien-phu-trung-ca-fried-shrimp-roll-with-flying-fish-roe-129k.jpg"
           },
           {
             "id": "roll-eel-plain",
-            "photo": "menu_pictures/C%C6%A1m%20cu%E1%BB%99n%20l%C6%B0%C6%A1n.png",
+            "photo": "assets/menu/com-cuon-luon.jpg",
             "nameVi": "Cơm Cuộn Lươn",
             "nameEn": "Eel Roll",
             "nameJp": "鰻ロール",
@@ -1129,7 +1130,7 @@
         "dishes": [
           {
             "id": "salad-salmon-avocado",
-            "photo": "menu_pictures/%20Salad%20b%C6%A1%20c%C3%A1%20h%E1%BB%93i.JPG",
+            "photo": "assets/menu/salad-bo-ca-hoi.jpg",
             "nameVi": "Salad Bơ Cá Hồi",
             "nameEn": "Salmon and Avocado Salad",
             "nameJp": "サーモンとアボカドのサラダ",
@@ -1137,7 +1138,7 @@
           },
           {
             "id": "salad-seafood",
-            "photo": "menu_pictures/Salad%20hai%20san%20%28converted%29.jpg",
+            "photo": "assets/menu/salad-hai-san-converted.jpg",
             "nameVi": "Salad Hải Sản",
             "nameEn": "Seafood Salad",
             "nameJp": "海鮮サラダ",
@@ -1145,7 +1146,7 @@
           },
           {
             "id": "salad-tuna",
-            "photo": "menu_pictures/SALAD%20C%C3%81%20NG%E1%BB%AA.JPG",
+            "photo": "assets/menu/salad-ca-ngu.jpg",
             "nameVi": "Salad Cá Ngừ",
             "nameEn": "Tuna Salad",
             "nameJp": "まぐろサラダ",
@@ -1177,7 +1178,7 @@
           },
           {
             "id": "salad-wakame",
-            "photo": "menu_pictures/Salad%20rong%20bi%E1%BB%83n.png",
+            "photo": "assets/menu/salad-rong-bien.jpg",
             "nameVi": "Salad Rong Biển",
             "nameEn": "Wakame Seaweed Salad",
             "nameJp": "海藻サラダ",
@@ -1185,7 +1186,7 @@
           },
           {
             "id": "salad-potato",
-            "photo": "menu_pictures/%20Salad%20khoai%20t%C3%A2y.jpg",
+            "photo": "assets/menu/salad-khoai-tay.jpg",
             "nameVi": "Salad Khoai Tây",
             "nameEn": "Potato Salad",
             "nameJp": "ポテトサラダ",
@@ -1202,7 +1203,7 @@
         "dishes": [
           {
             "id": "otsu-egg-roll",
-            "photo": "menu_pictures/TR%E1%BB%A8NG%20CU%E1%BB%98N%20KI%E1%BB%82U%20NH%E1%BA%ACT.jpg",
+            "photo": "assets/menu/trung-cuon-kieu-nhat.jpg",
             "nameVi": "Trứng Cuộn Kiểu Nhật",
             "nameEn": "Japanese Egg Rolls",
             "nameJp": "だし巻き卵",
@@ -1210,7 +1211,7 @@
           },
           {
             "id": "otsu-umaki",
-            "photo": "menu_pictures/TR%E1%BB%A8NG%20CU%E1%BB%98N%20L%C6%AF%C6%A0N%20NH%E1%BA%ACT.JPG",
+            "photo": "assets/menu/trung-cuon-luon-nhat.jpg",
             "nameVi": "Trứng Cuộn Lươn Nhật",
             "nameEn": "Umaki",
             "nameJp": "う巻き",
@@ -1223,7 +1224,7 @@
           },
           {
             "id": "otsu-gyoza",
-            "photo": "menu_pictures/H%C3%81%20C%E1%BA%A2O.JPG",
+            "photo": "assets/menu/ha-cao.jpg",
             "nameVi": "Há Cảo",
             "nameEn": "Gyoza",
             "nameJp": "餃子",
@@ -1231,7 +1232,7 @@
           },
           {
             "id": "otsu-edamame",
-            "photo": "menu_pictures/%C4%90%E1%BA%ACU%20L%C3%94NG.JPG",
+            "photo": "assets/menu/dau-long.jpg",
             "nameVi": "Đậu Lông",
             "nameEn": "Edamame",
             "nameJp": "枝豆",
@@ -1239,7 +1240,7 @@
           },
           {
             "id": "otsu-chilled-tofu",
-            "photo": "menu_pictures/%E5%86%B7%E5%A5%B4_%C4%90%E1%BA%ADu%20ph%E1%BB%A5%20l%E1%BA%A1nh_Fresh%20tofu%2045k.JPG",
+            "photo": "assets/menu/dau-phu-lanh-fresh-tofu-45k.jpg",
             "nameVi": "Đậu Phụ Lạnh",
             "nameEn": "Chilled Tofu",
             "nameJp": "冷や奴",
@@ -1247,7 +1248,7 @@
           },
           {
             "id": "otsu-wasabi-octopus",
-            "photo": "menu_pictures/B%E1%BA%A0CH%20TU%E1%BB%98C%20WASABI.JPG",
+            "photo": "assets/menu/bach-tuoc-wasabi.jpg",
             "nameVi": "Bạch Tuộc Wasabi",
             "nameEn": "Wasabi Octopus",
             "nameJp": "タコわさび",
@@ -1255,7 +1256,7 @@
           },
           {
             "id": "otsu-stingray-fin",
-            "photo": "menu_pictures/VI%20C%C3%81%20%C4%90U%E1%BB%90I%20N%C6%AF%E1%BB%9ANG%20%28cropped%29.jpg",
+            "photo": "assets/menu/vi-ca-duoi-nuong-cropped.jpg",
             "nameVi": "Vi Cá Đuối Nướng",
             "nameEn": "Grilled Stingray Fin",
             "nameJp": "エイヒレの炙り焼き",
@@ -1263,7 +1264,7 @@
           },
           {
             "id": "otsu-squid-tempura",
-            "photo": "menu_pictures/M%E1%BB%B0C%20KH%C3%94%20CHI%C3%8AN%20TEMPURA%20%28cropped%29.jpg",
+            "photo": "assets/menu/muc-kho-chien-tempura-cropped.jpg",
             "nameVi": "Mực Khô Chiên Tempura",
             "nameEn": "Dried Squid Tempura",
             "nameJp": "干しイカ天ぷら",
@@ -1271,7 +1272,7 @@
           },
           {
             "id": "otsu-fries",
-            "photo": "menu_pictures/KHOAI%20TAY%20CHIEN%20%28converted%29.jpg",
+            "photo": "assets/menu/khoai-tay-chien-converted.jpg",
             "nameVi": "Khoai Tây Chiên",
             "nameEn": "Fried Potato",
             "nameJp": "ポテトフライ",
@@ -1279,7 +1280,7 @@
           },
           {
             "id": "otsu-ginkgo",
-            "photo": "menu_pictures/B%E1%BA%A1ch%20qu%E1%BA%A3%20%20%283%29.jpg",
+            "photo": "assets/menu/bach-qua-3.jpg",
             "nameVi": "Bạch Quả Rang Muối",
             "nameEn": "Salt Roasted Ginkgo Nuts",
             "nameJp": "銀杏塩炒り",
@@ -1287,7 +1288,7 @@
           },
           {
             "id": "otsu-beef-steak",
-            "photo": "menu_pictures/B%C3%B2%20fuji%20%C3%A1p%20ch%E1%BA%A3o.jpg",
+            "photo": "assets/menu/bo-fuji-ap-chao.jpg",
             "nameVi": "Bò Fuji Áp Chảo",
             "nameEn": "Australian Beef Steak",
             "nameJp": "オーストラリア産牛ステーキ",
@@ -1295,7 +1296,7 @@
           },
           {
             "id": "otsu-blackcod-teriyaki",
-            "photo": "menu_pictures/C%C3%81%20TUY%E1%BA%BET%20TERIYAKI%20%28cropped%29.jpg",
+            "photo": "assets/menu/ca-tuyet-teriyaki-cropped.jpg",
             "nameVi": "Cá Tuyết Xốt Teriyaki",
             "nameEn": "Teriyaki Black Cod",
             "nameJp": "銀鱈照り焼き",
@@ -1303,7 +1304,7 @@
           },
           {
             "id": "otsu-salmon-teriyaki",
-            "photo": "menu_pictures/C%C3%81%20H%E1%BB%92I%20TERIYAKI.jpg",
+            "photo": "assets/menu/ca-hoi-teriyaki.jpg",
             "nameVi": "Cá Hồi Xốt Teriyaki",
             "nameEn": "Teriyaki Salmon",
             "nameJp": "サーモン照り焼き",
@@ -1311,7 +1312,7 @@
           },
           {
             "id": "otsu-eel-kappayaki",
-            "photo": "menu_pictures/%20L%C6%B0%C6%A1n%20n%C6%B0%E1%BB%9Bng%20x%E1%BB%91t%20kappayaki.jpg",
+            "photo": "assets/menu/luon-nuong-xot-kappayaki.jpg",
             "nameVi": "Lươn Nhật Sốt Kappayaki",
             "nameEn": "Kappayaki Eel",
             "nameJp": "うなぎのカッパ焼き",
@@ -1319,7 +1320,7 @@
           },
           {
             "id": "otsu-chicken-teriyaki",
-            "photo": "menu_pictures/%C4%90%C3%99I%20G%C3%80%20S%E1%BB%90T%20TERIYAKI.JPG",
+            "photo": "assets/menu/dui-ga-sot-teriyaki.jpg",
             "nameVi": "Đùi Gà Sốt Teriyaki",
             "nameEn": "Teriyaki Chicken Thigh",
             "nameJp": "鶏モモ照り焼き",
@@ -1327,7 +1328,7 @@
           },
           {
             "id": "otsu-tonpeiyaki",
-            "photo": "menu_pictures/B%C3%81NH%20TONTEIYAKI.JPG",
+            "photo": "assets/menu/banh-tonteiyaki.jpg",
             "nameVi": "Bánh Tonpeiyaki",
             "nameEn": "Tonpeiyaki",
             "nameJp": "とん平焼き",
@@ -1335,7 +1336,7 @@
           },
           {
             "id": "otsu-fried-tofu-mushroom",
-            "photo": "menu_pictures/%C4%90%E1%BA%ADu%20h%C5%A9%20chi%C3%AAn%20gi%C3%B2n%20s%E1%BB%91t%20n%E1%BA%A5m.JPG",
+            "photo": "assets/menu/dau-hu-chien-gion-sot-nam.jpg",
             "nameVi": "Đậu Hũ Chiên Giòn Sốt Nấm",
             "nameEn": "Deep-fried Tofu with Mushroom Sauce",
             "nameJp": "きのこソースがけ揚げ豆腐",
@@ -1343,7 +1344,7 @@
           },
           {
             "id": "otsu-shrimp-garlic",
-            "photo": "menu_pictures/T%C3%94M%20S%C3%9A%20X%C3%80O%20NG%E1%BB%92NG%20T%E1%BB%8EI.JPG",
+            "photo": "assets/menu/tom-su-xao-ngong-toi.jpg",
             "nameVi": "Tôm Sú Xào Ngổng Tỏi",
             "nameEn": "Stir-fried Shrimp with Garlic Sprouts",
             "nameJp": "エビとにんにくの芽の炒め",
@@ -1351,7 +1352,7 @@
           },
           {
             "id": "otsu-squid-garlic",
-            "photo": "menu_pictures/R%C3%82U%20M%E1%BB%B0C%20X%C3%80O%20NG%E1%BB%92NG%20T%E1%BB%8EI.JPG",
+            "photo": "assets/menu/rau-muc-xao-ngong-toi.jpg",
             "nameVi": "Râu Mực Xào Ngổng Tỏi",
             "nameEn": "Stir-fried Squid Tentacles with Garlic Sprouts",
             "nameJp": "イカゲソとにんにくの芽の炒め",
@@ -1368,7 +1369,7 @@
         "dishes": [
           {
             "id": "age-tempura-set",
-            "photo": "menu_pictures/TEMPURA%20T%E1%BB%94NG%20H%E1%BB%A2P.JPG",
+            "photo": "assets/menu/tempura-tong-hop.jpg",
             "nameVi": "Tempura Tổng Hợp",
             "nameEn": "Assorted Tempura",
             "nameJp": "天ぷら盛り合わせ",
@@ -1376,7 +1377,7 @@
           },
           {
             "id": "age-fried-chicken",
-            "photo": "menu_pictures/G%C3%80%20CHI%C3%8AN%20KI%E1%BB%82U%20NH%E1%BA%ACT%20%28cropped%29.jpg",
+            "photo": "assets/menu/ga-chien-kieu-nhat-cropped.jpg",
             "nameVi": "Gà Chiên Kiểu Nhật",
             "nameEn": "Japanese Fried Chicken with Tartar Sauce",
             "nameJp": "唐揚げ",
@@ -1384,7 +1385,7 @@
           },
           {
             "id": "age-okonomiyaki",
-            "photo": "menu_pictures/B%C3%A1nh%20x%C3%A8o%20Nh%E1%BA%ADt%20%281%29.jpg",
+            "photo": "assets/menu/banh-xeo-nhat-1.jpg",
             "nameVi": "Bánh Xèo Nhật",
             "nameEn": "Okonomiyaki",
             "nameJp": "お好み焼き",
@@ -1392,7 +1393,7 @@
           },
           {
             "id": "age-chicken-cartilage",
-            "photo": "menu_pictures/S%E1%BB%A5n%20g%C3%A0%20chi%C3%AAn.JPG",
+            "photo": "assets/menu/sun-ga-chien.jpg",
             "nameVi": "Sụn Gà Chiên",
             "nameEn": "Deep Fried Chicken Cartilage",
             "nameJp": "軟骨唐揚げ",
@@ -1400,7 +1401,7 @@
           },
           {
             "id": "age-takoyaki",
-            "photo": "menu_pictures/%E3%82%BF%E3%82%B3%E7%84%BC%E3%81%8D_b%C3%A1nh%20%20b%E1%BA%A1ch%20tu%E1%BB%99c.png",
+            "photo": "assets/menu/banh-bach-tuoc.jpg",
             "nameVi": "Bánh Bạch Tuộc",
             "nameEn": "Takoyaki",
             "nameJp": "たこ焼き",
@@ -1408,7 +1409,7 @@
           },
           {
             "id": "age-pork-katsu",
-            "photo": "menu_pictures/%E3%81%A8%E3%82%93%E3%81%8B%E3%81%A4%EF%BC%BFTh%E1%BB%8Bt%20heo%20chi%C3%AAn%20x%C3%B9.jpg",
+            "photo": "assets/menu/thit-heo-chien-xu.jpg",
             "nameVi": "Thịt Heo Chiên Xù",
             "nameEn": "Breaded Fried Pork",
             "nameJp": "豚カツ",
@@ -1416,7 +1417,7 @@
           },
           {
             "id": "age-shrimp-fry",
-            "photo": "menu_pictures/%E3%82%A8%E3%83%93%E3%83%95%E3%83%A9%E3%82%A4_T%C3%B4m%20chi%C3%AAn%20x%C3%B9_Deep%20fried%20breaded%20shrimp%2099k.JPG",
+            "photo": "assets/menu/tom-chien-xu-deep-fried-breaded-shrimp-99k.jpg",
             "nameVi": "Tôm Sú Chiên Xù",
             "nameEn": "Breaded Fried Shrimp",
             "nameJp": "エビフライ",
@@ -1424,7 +1425,7 @@
           },
           {
             "id": "age-baby-shrimp",
-            "photo": "menu_pictures/T%C3%94M%20NG%E1%BB%8CT%20CHI%C3%8AN%20KI%E1%BB%82U%20NH%E1%BA%ACT.JPG",
+            "photo": "assets/menu/tom-ngot-chien-kieu-nhat.jpg",
             "nameVi": "Tôm Ngọt Chiên Kiểu Nhật",
             "nameEn": "Deep-fried Baby Shrimp",
             "nameJp": "小エビ唐揚げ",
@@ -1441,7 +1442,7 @@
         "dishes": [
           {
             "id": "yaki-atka-mackerel",
-            "photo": "menu_pictures/C%C3%81%20TUY%E1%BA%BET%20N%C6%AF%E1%BB%9ANG%20MU%E1%BB%90I.JPG",
+            "photo": "assets/menu/ca-tuyet-nuong-muoi.jpg",
             "nameVi": "Cá Tuyết Nướng Muối",
             "nameEn": "Grilled Atka Mackerel",
             "nameJp": "ホッケの塩焼き",
@@ -1449,7 +1450,7 @@
           },
           {
             "id": "yaki-atka-mackerel-semidried",
-            "photo": "menu_pictures/HOKKE%201%20N%E1%BA%AENG.jpg",
+            "photo": "assets/menu/hokke-1-nang.jpg",
             "nameVi": "Cá Hokke 1 Nắng Nướng",
             "nameEn": "Semi-dried Grilled Atka Mackerel",
             "nameJp": "ホッケの一夜干し焼き",
@@ -1457,7 +1458,7 @@
           },
           {
             "id": "yaki-salmon-salt",
-            "photo": "menu_pictures/C%C3%81%20H%E1%BB%92I%20N%C6%AF%E1%BB%9ANG%20MU%E1%BB%90I%20%28cropped%29.jpg",
+            "photo": "assets/menu/ca-hoi-nuong-muoi-cropped.jpg",
             "nameVi": "Cá Hồi Nướng Muối",
             "nameEn": "Salt-grilled Salmon",
             "nameJp": "サーモン塩焼き",
@@ -1465,7 +1466,7 @@
           },
           {
             "id": "yaki-ayu-sweetfish",
-            "photo": "menu_pictures/C%C3%81%20%C4%90%E1%BA%AENG%20N%C6%AF%E1%BB%9ANG.JPG",
+            "photo": "assets/menu/ca-dang-nuong.jpg",
             "nameVi": "Cá Đắng Nướng Muối",
             "nameEn": "Grilled Ayu Sweetfish",
             "nameJp": "鮎の塩焼き",
@@ -1473,7 +1474,7 @@
           },
           {
             "id": "yaki-saba",
-            "photo": "menu_pictures/C%C3%81%20SABA%20N%C6%AF%E1%BB%9ANG%20MU%E1%BB%90I.JPG",
+            "photo": "assets/menu/ca-saba-nuong-muoi.jpg",
             "nameVi": "Cá Saba Nướng Muối",
             "nameEn": "Salt-grilled Saba",
             "nameJp": "サバの塩焼き",
@@ -1481,7 +1482,7 @@
           },
           {
             "id": "yaki-saury",
-            "photo": "menu_pictures/c%C3%A1%20thu%20%C4%91ao%20n%C6%B0%E1%BB%9Bng.png",
+            "photo": "assets/menu/ca-thu-dao-nuong.jpg",
             "nameVi": "Cá Thu Đao Nướng Muối",
             "nameEn": "Salt-grilled Saury",
             "nameJp": "さんまの塩焼き",
@@ -1489,7 +1490,7 @@
           },
           {
             "id": "yaki-salmon-head",
-            "photo": "menu_pictures/8.%E9%AE%AD%E3%81%AE%E9%A0%AD%E7%84%BC%E3%81%8D_%C4%90%E1%BA%A7u%20c%C3%A1%20h%E1%BB%93i%20n%C6%B0%E1%BB%9Bng_Grilled%20Salmon%20Head%20with%20Salt_110k.JPG",
+            "photo": "assets/menu/8-dau-ca-hoi-nuong-grilled-salmon-head-with-salt-110k.jpg",
             "nameVi": "Đầu Cá Hồi Nướng Muối",
             "nameEn": "Grilled Salmon Head",
             "nameJp": "サーモンカマ焼き",
@@ -1497,7 +1498,7 @@
           },
           {
             "id": "yaki-squid-tentacles",
-            "photo": "menu_pictures/R%C3%82U%20M%E1%BB%B0C%20N%C6%AF%E1%BB%9ANG%20S%E1%BB%90T.JPG",
+            "photo": "assets/menu/rau-muc-nuong-sot.jpg",
             "nameVi": "Râu Mực Nướng Xốt",
             "nameEn": "Grilled Squid Tentacles",
             "nameJp": "イカゲソ焼き",
@@ -1514,7 +1515,7 @@
           {
             "id": "yaki-chicken-negima",
             "featured": true,
-            "photo": "menu_pictures/%C4%90%C3%99I%20G%C3%80%20XI%C3%8AN%20H%C3%80NH%20N%C6%AF%E1%BB%9ANG.JPG",
+            "photo": "assets/menu/dui-ga-xien-hanh-nuong.jpg",
             "nameVi": "Đùi Gà Xiên Hành Nướng",
             "nameEn": "Grilled Chicken with Green Onion",
             "nameJp": "鶏ねぎま",
@@ -1524,7 +1525,7 @@
           },
           {
             "id": "yaki-king-oyster-mushroom",
-            "photo": "menu_pictures/n%E1%BA%A5m%20%C4%91%C3%B9i%20g%C3%A0%20n%C6%B0%E1%BB%9Bng.png",
+            "photo": "assets/menu/nam-dui-ga-nuong.jpg",
             "nameVi": "Nấm Đùi Gà Nướng",
             "nameEn": "Grilled King Oyster Mushroom",
             "nameJp": "エリンギ焼き",
@@ -1542,7 +1543,7 @@
           {
             "id": "rice-eel-bowl",
             "featured": true,
-            "photo": "menu_pictures/C%C6%A0M%20L%C6%AF%C6%A0N%20N%C6%AF%E1%BB%9ANG.JPG",
+            "photo": "assets/menu/com-luon-nuong.jpg",
             "nameVi": "Cơm Lươn Nướng",
             "nameEn": "Eel Bowl",
             "nameJp": "うな丼",
@@ -1560,7 +1561,7 @@
           },
           {
             "id": "rice-gyudon",
-            "photo": "menu_pictures/M%C3%93N%20LUNCH%20SET%20M%E1%BB%9AI/C%C6%A0M%20TH%E1%BB%90%20B%C3%92%20X%C3%80O.JPG",
+            "photo": "assets/menu/com-tho-bo-xao.jpg",
             "nameVi": "Cơm Thố Bò Xào",
             "nameEn": "Gyudon",
             "nameJp": "牛丼",
@@ -1568,7 +1569,7 @@
           },
           {
             "id": "rice-teriyaki-chicken-bowl",
-            "photo": "menu_pictures/M%C3%93N%20LUNCH%20SET%20M%E1%BB%9AI/C%C6%A0M%20TH%E1%BB%90%20G%C3%80%20X%E1%BB%90T%20TERIYAKI.JPG",
+            "photo": "assets/menu/com-tho-ga-xot-teriyaki.jpg",
             "nameVi": "Cơm Thố Gà Xốt Teriyaki",
             "nameEn": "Teriyaki Chicken Bowl",
             "nameJp": "鶏の照り焼き丼",
@@ -1576,7 +1577,7 @@
           },
           {
             "id": "rice-seafood-bowl",
-            "photo": "menu_pictures/C%C6%A0M%20SUSHI%20H%E1%BA%A2I%20S%E1%BA%A2N%20T%E1%BB%94NG%20H%E1%BB%A2P.JPG",
+            "photo": "assets/menu/com-sushi-hai-san-tong-hop.jpg",
             "nameVi": "Cơm Sushi Hải Sản Tổng Hợp",
             "nameEn": "Raw Seafood Bowl",
             "nameJp": "海鮮丼",
@@ -1590,7 +1591,7 @@
           },
           {
             "id": "rice-salmon-avocado-bowl",
-            "photo": "menu_pictures/M%C3%93N%20LUNCH%20SET%20M%E1%BB%9AI/C%C6%A0M%20TH%E1%BB%90%20SUSHI%20C%C3%81%20H%E1%BB%92I.JPG",
+            "photo": "assets/menu/com-tho-sushi-ca-hoi.jpg",
             "nameVi": "Cơm Thố Sushi Cá Hồi Và Bơ",
             "nameEn": "Salmon and Avocado Bowl",
             "nameJp": "サーモン丼",
@@ -1604,7 +1605,7 @@
           },
           {
             "id": "rice-oyakodon",
-            "photo": "menu_pictures/C%C6%A0M%20TH%E1%BB%90%20G%C3%80%20X%E1%BB%90T%20TR%E1%BB%A8NG.JPG",
+            "photo": "assets/menu/com-tho-ga-xot-trung.jpg",
             "nameVi": "Cơm Thố Gà Xốt Trứng",
             "nameEn": "Oyakodon",
             "nameJp": "親子丼",
@@ -1612,7 +1613,7 @@
           },
           {
             "id": "rice-katsudon",
-            "photo": "menu_pictures/C%C6%A0M%20TH%E1%BB%90%20HEO%20CHI%C3%8AN%20X%C3%99%20X%E1%BB%90T%20TR%E1%BB%A8NG.JPG",
+            "photo": "assets/menu/com-tho-heo-chien-xu-xot-trung.jpg",
             "nameVi": "Cơm Thố Heo Chiên Xù Xốt Trứng",
             "nameEn": "Katsudon",
             "nameJp": "カツ丼",
@@ -1620,7 +1621,7 @@
           },
           {
             "id": "rice-spicy-pork-fried",
-            "photo": "menu_pictures/C%C6%A1m%20chi%C3%AAn%20th%E1%BB%8Bt%20cay.png",
+            "photo": "assets/menu/com-chien-thit-cay.jpg",
             "nameVi": "Cơm Chiên Thịt Cay",
             "nameEn": "Spicy Pork Fried Rice",
             "nameJp": "旨辛ミンチチャーハン",
@@ -1628,7 +1629,7 @@
           },
           {
             "id": "rice-seafood-fried",
-            "photo": "menu_pictures/C%C6%A0M%20CHI%C3%8AN%20H%E1%BA%A2I%20S%E1%BA%A2N.JPG",
+            "photo": "assets/menu/com-chien-hai-san.jpg",
             "nameVi": "Cơm Chiên Hải Sản",
             "nameEn": "Seafood Fried Rice",
             "nameJp": "海鮮チャーハン",
@@ -1636,7 +1637,7 @@
           },
           {
             "id": "rice-shrimp-curry",
-            "photo": "menu_pictures/C%C6%A0M%20C%C3%80%20RI%20T%C3%94M%20CHI%C3%8AN.jpg",
+            "photo": "assets/menu/com-ca-ri-tom-chien.jpg",
             "nameVi": "Cơm Cà Ri Tôm Chiên Xù",
             "nameEn": "Fried Shrimp Curry",
             "nameJp": "エビフライカレー",
@@ -1644,7 +1645,7 @@
           },
           {
             "id": "rice-tonkatsu-curry",
-            "photo": "menu_pictures/C%C6%A0M%20C%C3%80%20RI%20HEO%20CHI%C3%8AN%20X%C3%99.jpg",
+            "photo": "assets/menu/com-ca-ri-heo-chien-xu.jpg",
             "nameVi": "Cơm Cà Ri Heo Chiên Xù",
             "nameEn": "Tonkatsu Curry",
             "nameJp": "とんかつカレーライス",
@@ -1652,7 +1653,7 @@
           },
           {
             "id": "rice-chicken-cutlet-curry",
-            "photo": "menu_pictures/C%C6%A0M%20C%C3%80%20RI%20G%C3%80%20CHI%C3%8AN.jpg",
+            "photo": "assets/menu/com-ca-ri-ga-chien.jpg",
             "nameVi": "Cơm Cà Ri Gà Chiên",
             "nameEn": "Chicken Cutlet Curry",
             "nameJp": "チキンカツカレー",
@@ -1669,7 +1670,7 @@
         "dishes": [
           {
             "id": "udon-tempura",
-            "photo": "menu_pictures/M%E1%BB%B2%20UDON%20%C4%82N%20K%C3%88M%20TEMPURA.jpg",
+            "photo": "assets/menu/my-udon-an-kem-tempura.jpg",
             "nameVi": "Mì Udon Ăn Kèm Tempura",
             "nameEn": "Tempura Udon",
             "nameJp": "天ぷらうどん",
@@ -1677,7 +1678,7 @@
           },
           {
             "id": "udon-beef",
-            "photo": "menu_pictures/M%E1%BB%B2%20UDON%20TH%E1%BB%8AT%20B%C3%92.jpeg",
+            "photo": "assets/menu/my-udon-thit-bo.jpg",
             "nameVi": "Mì Udon Thịt Bò",
             "nameEn": "Beef Udon",
             "nameJp": "牛肉うどん",
@@ -1685,7 +1686,7 @@
           },
           {
             "id": "udon-stirfried-beef-seafood",
-            "photo": "menu_pictures/M%E1%BB%B2%20UDON%20X%C3%80O%20TH%E1%BB%8AT%20B%C3%92.jpg",
+            "photo": "assets/menu/my-udon-xao-thit-bo.jpg",
             "nameVi": "Mì Udon Xào Thịt Bò/Hải Sản",
             "nameEn": "Stir-fried Udon Noodle with Beef/Seafood",
             "nameJp": "牛肉・海鮮焼きうどん",
@@ -1693,7 +1694,7 @@
           },
           {
             "id": "udon-curry",
-            "photo": "menu_pictures/M%E1%BB%B2%20UDON%20C%C3%80%20RI.jpg",
+            "photo": "assets/menu/my-udon-ca-ri.jpg",
             "nameVi": "Mì Udon Cà Ri",
             "nameEn": "Curry Udon Noodle",
             "nameJp": "カレーうどん",
@@ -1701,7 +1702,7 @@
           },
           {
             "id": "udon-chawanmushi",
-            "photo": "menu_pictures/TR%E1%BB%A8NG%20H%E1%BA%A4P.JPG",
+            "photo": "assets/menu/trung-hap.jpg",
             "nameVi": "Trứng Hấp",
             "nameEn": "Savory Steamed Egg Custard",
             "nameJp": "茶碗蒸し",
@@ -1714,7 +1715,7 @@
           },
           {
             "id": "udon-miso-soup",
-            "photo": "menu_pictures/S%C3%9AP%20MISO.JPG",
+            "photo": "assets/menu/sup-miso.jpg",
             "nameVi": "Súp Miso",
             "nameEn": "Miso Soup",
             "nameJp": "味噌汁",

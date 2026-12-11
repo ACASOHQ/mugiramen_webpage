@@ -430,10 +430,10 @@
   <sc-if value="{{ dishOpen }}" hint-placeholder-val="{{ false }}">
     <div class="dmodal" onClick="{{ closeDish }}">
       <div class="dcard" role="dialog" aria-modal="true" aria-labelledby="dtitle">
-        <sc-if value="{{ dish.hasPhoto }}" hint-placeholder-val="{{ true }}"><img src="{{ dish.photo }}" alt="{{ dish.name }}"></sc-if>
+        <sc-for list="{{ dishPics }}" as="dp" hint-placeholder-count="0"><img src="{{ dp.src }}" alt="{{ dp.alt }}" loading="lazy"></sc-for>
         <div class="dbody">
           <sc-if value="{{ dish.featured }}" hint-placeholder-val="{{ false }}"><span class="dtag">{{ txt.featuredTag }}</span></sc-if>
-          <sc-if value="{{ dish.hasJp }}" hint-placeholder-val="{{ true }}"><span class="jp" lang="ja">{{ dish.jp }}</span></sc-if>
+          <sc-if value="{{ dish.hasJp }}" hint-placeholder-val="{{ false }}"><span class="jp" lang="ja">{{ dish.jp }}</span></sc-if>
           <h2 id="dtitle">{{ dish.name }}</h2>
           <span class="kick">{{ ui.flavour }}</span>
           <p>{{ dish.descShown }}</p>
@@ -937,6 +937,7 @@ class Component extends DCLogic {
       menuDelivery, menuHasDelivery: menuDelivery.length > 0,
       bestSellers, hasBestSellers: bestSellers.length > 0,
       dish, dishOpen: !!this.state.dish, closeDish,
+      dishPics: dish.hasPhoto ? [{ src: dish.photo, alt: dish.name }] : [],
       menuReserveUrl: 'reservation.html?branch=' + encodeURIComponent((this.locationData.find(l => l.slug === loc) || {}).short || ''),
       locations,
       news, hasNews: news.length > 0, noNews: news.length === 0, jobs, hasJobs: jobs.length > 0, noJobs: jobs.length === 0,

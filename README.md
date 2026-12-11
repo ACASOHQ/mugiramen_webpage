@@ -34,6 +34,9 @@ under `/site/` and commits content changes here.
 - Each branch can list `delivery` links (`grab`, `shopeefood`, `capichi`,
   `deliveryk`) and up to three `photos`; both show on its card in the
   "Hệ thống" tab, and the delivery links also show on the menu.
+- Menu photos are web-sized copies in `assets/menu/` (max 1200px). The
+  originals stay in `menu_pictures/`; photos uploaded in the admin are resized
+  automatically.
 - `index.html?branch=<slug>` opens that branch's menu. `qr.html` is a
   printable sheet of the table QR codes (`assets/qr/menu-<slug>.svg`) that
   point there; regenerate them if the site moves to another domain.
