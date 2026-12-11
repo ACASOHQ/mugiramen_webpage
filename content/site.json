@@ -736,7 +736,7 @@
           },
           {
             "id": "ramen-mazesoba",
-            "photo": "assets/menu/maze-soba.jpg",
+            "photo": "assets/menu/mi-tron-maze-soba.jpg",
             "nameVi": "Mỳ Trộn",
             "nameEn": "Japanese Mixed Noodles",
             "nameJp": "混ぜ蕎麦",
@@ -1033,7 +1033,8 @@
             "nameVi": "Cơm Cuộn Lươn Bơ",
             "nameEn": "Eel & Avocado Roll",
             "nameJp": "鰻アボカドロール",
-            "price": "179.000₫"
+            "price": "179.000₫",
+            "photo": "assets/menu/com-cuon-luon-bo.jpg"
           },
           {
             "id": "roll-salmon",
@@ -1162,7 +1163,8 @@
             "nameVi": "Salad Trứng Cua Rong Biển",
             "nameEn": "Fresh Seaweed Salad with Tobiko",
             "nameJp": "海藻とびっ子のサラダ",
-            "price": "99.000₫"
+            "price": "99.000₫",
+            "photo": "assets/menu/salad-trung-cua-rong-bien.jpg"
           },
           {
             "id": "salad-sea-grapes",
@@ -1174,7 +1176,8 @@
               "mon-city": {
                 "hidden": true
               }
-            }
+            },
+            "photo": "assets/menu/salad-rong-nho.jpg"
           },
           {
             "id": "salad-wakame",
@@ -1508,7 +1511,7 @@
                 "nameVi": "Mực Ống Nướng",
                 "nameEn": "Grilled Squid",
                 "nameJp": "イカのグリル",
-                "photo": ""
+                "photo": "assets/menu/muc-ong-nuong-mon-city.jpg"
               }
             }
           },
@@ -1553,7 +1556,7 @@
                 "nameVi": "Cơm Lươn Nồi Đá",
                 "nameEn": "Grilled Eel Rice Bowl",
                 "nameJp": "石焼ひつまぶし",
-                "photo": ""
+                "photo": "assets/menu/com-luon-noi-da-mon-city.jpg"
               }
             },
             "descVi": "Lươn Nhật nướng phết xốt kabayaki ngọt mặn, đặt trên cơm nóng. Mềm, béo và thơm mùi than.",
