@@ -149,12 +149,14 @@
       <div class="wrap">
 
         <div class="menubar">
-          <div class="row" role="group" aria-label="{{ txt.restaurantLabel }}">
-            <span>{{ txt.restaurantLabel }}</span>
-            <sc-for list="{{ menuLocationOpts }}" as="lo" hint-placeholder-count="3">
-              <button type="button" class="{{ lo.cls }}" aria-pressed="{{ lo.active }}" onClick="{{ lo.select }}">{{ lo.label }}</button>
-            </sc-for>
-            <span class="note rnote">{{ txt.menuNote }}</span>
+          <div class="mbloc">
+            <div class="row" role="group" aria-label="{{ txt.restaurantLabel }}">
+              <span>{{ txt.restaurantLabel }}</span>
+              <sc-for list="{{ menuLocationOpts }}" as="lo" hint-placeholder-count="3">
+                <button type="button" class="{{ lo.cls }}" aria-pressed="{{ lo.active }}" onClick="{{ lo.select }}">{{ lo.label }}</button>
+              </sc-for>
+            </div>
+            <p class="note rnote">{{ txt.menuNote }}</p>
           </div>
           <sc-if value="{{ menuHasDelivery }}" hint-placeholder-val="{{ false }}">
             <div class="row dlv">
