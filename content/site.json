@@ -7,9 +7,10 @@
   "social": {
     "facebook": "https://www.facebook.com/MugiRamen.Izakaya",
     "zalo": "",
-    "instagram": "",
-    "tiktok": "",
-    "youtube": ""
+    "instagram": "https://www.instagram.com/mugiramenizakaya",
+    "tiktok": "https://www.tiktok.com/@mugiramenizakaya",
+    "youtube": "",
+    "threads": "https://www.threads.com/@mugiramenizakaya"
   },
   "text": {
     "reserve": {
@@ -68,7 +69,7 @@
       "ja": "ご予約"
     },
     "findUs": {
-      "vi": "Cơ sở & liên hệ",
+      "vi": "Hệ thống & liên hệ",
       "en": "Restaurants & contact",
       "ja": "店舗・お問い合わせ"
     },
@@ -123,9 +124,9 @@
       "ja": "店舗"
     },
     "featuredTag": {
-      "vi": "Nổi bật",
-      "en": "Featured",
-      "ja": "おすすめ"
+      "vi": "Bán chạy",
+      "en": "Best seller",
+      "ja": "人気"
     },
     "toppings": {
       "vi": "Topping thêm",
@@ -206,6 +207,16 @@
       "vi": "Hương vị Nhật Bản\ntrong từng khoảnh khắc",
       "en": "The taste of Japan\nin every moment",
       "ja": "日本の味を、\nひとときごとに"
+    },
+    "delivery": {
+      "vi": "Đặt giao hàng",
+      "en": "Order delivery",
+      "ja": "デリバリー"
+    },
+    "bestSellers": {
+      "vi": "Món bán chạy",
+      "en": "Best sellers",
+      "ja": "人気メニュー"
     }
   },
   "images": {
@@ -352,12 +363,12 @@
       "pos": "center 45%",
       "imgFirst": false,
       "kicker": {
-        "vi": "Cơ sở",
+        "vi": "Hệ thống",
         "en": "The restaurants",
         "ja": "店舗"
       },
       "title": {
-        "vi": "Ba cơ sở tại Hà Nội",
+        "vi": "Hệ thống ba cơ sở tại Hà Nội",
         "en": "Three restaurants in Hanoi",
         "ja": "ハノイの3店舗"
       },
@@ -420,7 +431,25 @@
       "lunch": "10:30 – 14:00",
       "dinner": "17:00 – 22:00",
       "phone": "0966 75 0202",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=37+Lo+TT01+Mon+City+Ngo+4+Ham+Nghi+Tu+Liem+Hanoi"
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=37+Lo+TT01+Mon+City+Ngo+4+Ham+Nghi+Tu+Liem+Hanoi",
+      "delivery": [
+        {
+          "app": "grab",
+          "url": "https://food.grab.com/vn/vi/restaurant/online-delivery/5-C7LZLY2CBEVFCE"
+        },
+        {
+          "app": "shopeefood",
+          "url": "https://spf.shopee.vn/2VrAu1Rb1T"
+        },
+        {
+          "app": "deliveryk",
+          "url": "https://www.deliveryk.com/shops/13907"
+        }
+      ],
+      "photos": [
+        "assets/photos/branch-moncity-interior.jpg",
+        "assets/photos/branch-moncity-entrance.jpg"
+      ]
     },
     {
       "short": "Golden Palace, Mễ Trì",
@@ -431,7 +460,22 @@
       "lunch": "10:30 – 14:00",
       "dinner": "17:00 – 22:00",
       "phone": "0866 60 7560",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Golden+Palace+99+Me+Tri+Tu+Liem+Hanoi"
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Golden+Palace+99+Me+Tri+Tu+Liem+Hanoi",
+      "delivery": [
+        {
+          "app": "grab",
+          "url": "https://r.grab.com/g/6-20260824_165246_9144E171C92C4D578A16ADE3ABF77D30_MEXMPS-5-C7KHFEBBCGEJJN"
+        },
+        {
+          "app": "deliveryk",
+          "url": "https://www.deliveryk.com/shops/13874"
+        }
+      ],
+      "photos": [
+        "assets/photos/branch-goldenpalace-dining.jpg",
+        "assets/photos/branch-goldenpalace-counter.jpg",
+        "assets/photos/branch-goldenpalace-facade.jpg"
+      ]
     },
     {
       "short": "Phan Chu Trinh",
@@ -442,7 +486,24 @@
       "lunch": "10:30 – 14:00",
       "dinner": "17:00 – 22:00",
       "phone": "0866 75 3375",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=23+Phan+Chu+Trinh+Cua+Nam+Hanoi"
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=23+Phan+Chu+Trinh+Cua+Nam+Hanoi",
+      "delivery": [
+        {
+          "app": "grab",
+          "url": "https://r.grab.com/g/6-20260824_165232_9144E171C92C4D578A16ADE3ABF77D30_MEXMPS-5-C7LZLY2ET7WBME"
+        },
+        {
+          "app": "capichi",
+          "url": "https://capichideliveryapp.app.link/b7IWHnkuR5b"
+        },
+        {
+          "app": "deliveryk",
+          "url": "https://www.deliveryk.com/shops/13908"
+        }
+      ],
+      "photos": [
+        "assets/photos/branch-pct-reception.jpg"
+      ]
     }
   ],
   "menu": {
@@ -519,7 +580,9 @@
             "nameEn": "Tokusei Tonkotsu Shoyu Ramen",
             "nameVi": "Tokusei Tonkotsu Shoyu Ramen",
             "nameJp": "特製豚骨醤油ラーメン",
-            "price": "189.000₫"
+            "price": "189.000₫",
+            "descVi": "Nước dùng xương heo hầm nhiều giờ, trắng sữa và béo ngậy, hoà cùng nước tương shoyu đậm đà. Vị mặn ngọt cân bằng, thơm mùi xương hầm. Bản Tokusei (đặc biệt) thêm chashu, trứng lòng đào và rong biển.",
+            "desc": "Pork-bone broth simmered for hours until milky and rich, seasoned with savoury shoyu. Deep, rounded and gently sweet. The Tokusei (special) bowl adds extra chashu, a soft-boiled egg and nori."
           },
           {
             "id": "ramen-tonkotsu-shoyu",
@@ -527,7 +590,9 @@
             "nameEn": "Tonkotsu Shoyu Ramen",
             "nameVi": "Tonkotsu Shoyu Ramen",
             "nameJp": "豚骨醤油ラーメン",
-            "price": "149.000₫"
+            "price": "149.000₫",
+            "descVi": "Nước dùng xương heo hầm nhiều giờ, trắng sữa và béo ngậy, hoà cùng nước tương shoyu đậm đà. Vị mặn ngọt cân bằng, thơm mùi xương hầm.",
+            "desc": "Pork-bone broth simmered for hours until milky and rich, seasoned with savoury shoyu. Deep, rounded and gently sweet."
           },
           {
             "id": "ramen-tonkotsu-miso-toku",
@@ -535,7 +600,9 @@
             "nameEn": "Tokusei Tonkotsu Miso Ramen",
             "nameVi": "Tokusei Tonkotsu Miso Ramen",
             "nameJp": "特製豚骨味噌ラーメン",
-            "price": "199.000₫"
+            "price": "199.000₫",
+            "descVi": "Nước dùng tonkotsu béo ngậy kết hợp miso lên men, vị đậm, hơi ngọt bùi và rất tròn vị. Bản Tokusei (đặc biệt) thêm chashu, trứng lòng đào và rong biển.",
+            "desc": "Creamy tonkotsu broth blended with fermented miso: bold, nutty, slightly sweet and full-bodied. The Tokusei (special) bowl adds extra chashu, a soft-boiled egg and nori."
           },
           {
             "id": "ramen-tonkotsu-miso",
@@ -543,7 +610,9 @@
             "nameEn": "Tonkotsu Miso Ramen",
             "nameVi": "Tonkotsu Miso Ramen",
             "nameJp": "豚骨味噌ラーメン",
-            "price": "159.000₫"
+            "price": "159.000₫",
+            "descVi": "Nước dùng tonkotsu béo ngậy kết hợp miso lên men, vị đậm, hơi ngọt bùi và rất tròn vị.",
+            "desc": "Creamy tonkotsu broth blended with fermented miso: bold, nutty, slightly sweet and full-bodied."
           },
           {
             "id": "ramen-wafu-tonkotsu-toku",
@@ -551,7 +620,9 @@
             "nameEn": "Tokusei Wafu Tonkotsu Ramen",
             "nameVi": "Tokusei Wafu Tonkotsu Ramen",
             "nameJp": "特製和風豚骨ラーメン",
-            "price": "189.000₫"
+            "price": "189.000₫",
+            "descVi": "Tonkotsu kiểu Nhật pha nước dashi cá ngừ bào katsuobushi. Béo nhưng thanh, hậu vị khói nhẹ của cá. Bản Tokusei (đặc biệt) thêm chashu, trứng lòng đào và rong biển.",
+            "desc": "Japanese-style tonkotsu blended with katsuobushi dashi. Rich yet clean, with a light smoky fish finish. The Tokusei (special) bowl adds extra chashu, a soft-boiled egg and nori."
           },
           {
             "id": "ramen-wafu-tonkotsu",
@@ -559,7 +630,9 @@
             "nameEn": "Wafu Tonkotsu Ramen",
             "nameVi": "Wafu Tonkotsu Ramen",
             "nameJp": "和風豚骨ラーメン",
-            "price": "149.000₫"
+            "price": "149.000₫",
+            "descVi": "Tonkotsu kiểu Nhật pha nước dashi cá ngừ bào katsuobushi. Béo nhưng thanh, hậu vị khói nhẹ của cá.",
+            "desc": "Japanese-style tonkotsu blended with katsuobushi dashi. Rich yet clean, with a light smoky fish finish."
           },
           {
             "id": "ramen-tantan-toku",
@@ -567,7 +640,9 @@
             "nameEn": "Toku Tantan Ramen",
             "nameVi": "Toku Tantan Ramen",
             "nameJp": "特担々麺",
-            "price": "159.000₫"
+            "price": "159.000₫",
+            "descVi": "Nước dùng mè rang sánh mịn, thịt băm xào cay và dầu ớt. Cay ấm, thơm bùi, hậu vị tê nhẹ. Bản Toku thêm chashu và trứng lòng đào.",
+            "desc": "Silky sesame broth with spicy minced pork and chilli oil. Warm heat, nutty and gently numbing. The Toku bowl adds extra chashu and a soft-boiled egg."
           },
           {
             "id": "ramen-tantan",
@@ -575,7 +650,9 @@
             "nameEn": "Tantan Ramen",
             "nameVi": "Tantan Ramen",
             "nameJp": "担々麺",
-            "price": "119.000₫"
+            "price": "119.000₫",
+            "descVi": "Nước dùng mè rang sánh mịn, thịt băm xào cay và dầu ớt. Cay ấm, thơm bùi, hậu vị tê nhẹ.",
+            "desc": "Silky sesame broth with spicy minced pork and chilli oil. Warm heat, nutty and gently numbing."
           },
           {
             "id": "ramen-miso-toku",
@@ -583,7 +660,9 @@
             "nameEn": "Toku Miso Ramen",
             "nameVi": "Toku Miso Ramen",
             "nameJp": "特味噌ラーメン",
-            "price": "159.000₫"
+            "price": "159.000₫",
+            "descVi": "Nước dùng gà trong hoà miso Nhật. Vị đậm đà, mặn ngọt dịu, dễ ăn. Bản Toku thêm chashu và trứng lòng đào.",
+            "desc": "Clear chicken broth with Japanese miso. Hearty, savoury and mellow. The Toku bowl adds extra chashu and a soft-boiled egg."
           },
           {
             "id": "ramen-miso",
@@ -591,7 +670,9 @@
             "nameEn": "Miso Ramen",
             "nameVi": "Miso Ramen",
             "nameJp": "味噌ラーメン",
-            "price": "109.000₫"
+            "price": "109.000₫",
+            "descVi": "Nước dùng gà trong hoà miso Nhật. Vị đậm đà, mặn ngọt dịu, dễ ăn.",
+            "desc": "Clear chicken broth with Japanese miso. Hearty, savoury and mellow."
           },
           {
             "id": "ramen-shoyu-toku",
@@ -599,7 +680,9 @@
             "nameEn": "Toku Shoyu Ramen",
             "nameVi": "Toku Shoyu Ramen",
             "nameJp": "特醤油ラーメン",
-            "price": "149.000₫"
+            "price": "149.000₫",
+            "descVi": "Nước dùng gà trong vắt nêm nước tương shoyu. Thanh, thơm mùi tương, kiểu ramen Tokyo cổ điển. Bản Toku thêm chashu và trứng lòng đào.",
+            "desc": "Clear chicken broth seasoned with shoyu. Light and aromatic, in the classic Tokyo style. The Toku bowl adds extra chashu and a soft-boiled egg."
           },
           {
             "id": "ramen-shoyu",
@@ -607,7 +690,9 @@
             "nameEn": "Shoyu Ramen",
             "nameVi": "Shoyu Ramen",
             "nameJp": "醤油ラーメン",
-            "price": "109.000₫"
+            "price": "109.000₫",
+            "descVi": "Nước dùng gà trong vắt nêm nước tương shoyu. Thanh, thơm mùi tương, kiểu ramen Tokyo cổ điển.",
+            "desc": "Clear chicken broth seasoned with shoyu. Light and aromatic, in the classic Tokyo style."
           },
           {
             "id": "ramen-shio-toku",
@@ -615,7 +700,9 @@
             "nameEn": "Toku Shio Ramen",
             "nameVi": "Toku Shio Ramen",
             "nameJp": "特塩ラーメン",
-            "price": "139.000₫"
+            "price": "139.000₫",
+            "descVi": "Nước dùng gà trong nêm muối biển. Thanh nhẹ nhất trong thực đơn, giữ trọn vị ngọt của nước hầm. Bản Toku thêm chashu và trứng lòng đào.",
+            "desc": "Clear chicken broth seasoned with sea salt. Our lightest bowl, letting the broth's sweetness through. The Toku bowl adds extra chashu and a soft-boiled egg."
           },
           {
             "id": "ramen-shio",
@@ -623,7 +710,9 @@
             "nameEn": "Shio Ramen",
             "nameVi": "Shio Ramen",
             "nameJp": "塩ラーメン",
-            "price": "99.000₫"
+            "price": "99.000₫",
+            "descVi": "Nước dùng gà trong nêm muối biển. Thanh nhẹ nhất trong thực đơn, giữ trọn vị ngọt của nước hầm.",
+            "desc": "Clear chicken broth seasoned with sea salt. Our lightest bowl, letting the broth's sweetness through."
           },
           {
             "id": "ramen-cold-sesame-shoyu",
@@ -631,7 +720,9 @@
             "nameVi": "Mỳ Ramen Lạnh vị Xốt Mè/vị Shoyu",
             "nameEn": "Cold Ramen with Sesame/Shoyu Sauce",
             "nameJp": "冷やし中華ごまだれ/醤油",
-            "price": "139.000₫"
+            "price": "139.000₫",
+            "descVi": "Mì ramen lạnh dai, ăn kèm xốt mè béo bùi hoặc xốt shoyu thanh mát. Hợp ngày nóng.",
+            "desc": "Chilled springy noodles with a creamy sesame sauce or a light shoyu dressing. Made for hot days."
           },
           {
             "id": "ramen-tsukemen",
@@ -639,7 +730,9 @@
             "nameVi": "Mỳ Chấm",
             "nameEn": "Wafu Tonkotsu Tsukemen",
             "nameJp": "和風豚骨つけ麺",
-            "price": "149.000₫"
+            "price": "149.000₫",
+            "descVi": "Mì sợi to, dai, chấm vào nước dùng wafu tonkotsu cô đặc, đậm vị hơn nước ramen thường.",
+            "desc": "Thick, chewy noodles to dip into a concentrated wafu tonkotsu broth, richer than a regular ramen soup."
           },
           {
             "id": "ramen-mazesoba",
@@ -647,7 +740,9 @@
             "nameVi": "Mỳ Trộn",
             "nameEn": "Japanese Mixed Noodles",
             "nameJp": "混ぜ蕎麦",
-            "price": "149.000₫"
+            "price": "149.000₫",
+            "descVi": "Mì trộn không nước: sợi mì dai trộn đều xốt đậm đà, thịt băm và topping. Đậm vị, thơm và no lâu.",
+            "desc": "Brothless mixed noodles: chewy noodles tossed in a rich sauce with minced pork and toppings. Bold and filling."
           }
         ]
       },
@@ -670,7 +765,9 @@
               "mon-city": {
                 "hidden": true
               }
-            }
+            },
+            "descVi": "Tuyển chọn cá tươi trong ngày, thái lát dày: ngọt tự nhiên, béo mềm. Ăn kèm wasabi và xì dầu Nhật.",
+            "desc": "A selection of the day's freshest fish, thickly sliced: naturally sweet and buttery. Served with wasabi and soy."
           },
           {
             "id": "sashimi-mix6",
@@ -1098,9 +1195,9 @@
       },
       {
         "key": "otsumami",
-        "labelVi": "Món Nhậu",
-        "labelEn": "Otsumami",
-        "labelJa": "おつまみ",
+        "labelVi": "Khai vị",
+        "labelEn": "Appetizers",
+        "labelJa": "前菜",
         "layout": "cards",
         "dishes": [
           {
@@ -1421,7 +1518,9 @@
             "nameVi": "Đùi Gà Xiên Hành Nướng",
             "nameEn": "Grilled Chicken with Green Onion",
             "nameJp": "鶏ねぎま",
-            "price": "165.000₫"
+            "price": "165.000₫",
+            "descVi": "Đùi gà xiên xen hành boa-rô, nướng than. Da giòn thơm khói, thịt mọng nước, phết xốt tare ngọt mặn.",
+            "desc": "Chicken thigh skewered with leek and grilled over charcoal: smoky crisp skin, juicy meat and a sweet-savoury tare glaze."
           },
           {
             "id": "yaki-king-oyster-mushroom",
@@ -1455,7 +1554,9 @@
                 "nameJp": "石焼ひつまぶし",
                 "photo": ""
               }
-            }
+            },
+            "descVi": "Lươn Nhật nướng phết xốt kabayaki ngọt mặn, đặt trên cơm nóng. Mềm, béo và thơm mùi than.",
+            "desc": "Japanese eel grilled with sweet-savoury kabayaki sauce over hot rice. Tender, rich and smoky."
           },
           {
             "id": "rice-gyudon",

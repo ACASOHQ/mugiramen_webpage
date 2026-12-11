@@ -135,7 +135,7 @@
         <div class="links">
           <a href="index.html" data-i18n="navHome">Trang chủ</a>
           <a href="index.html#menu" data-i18n="navMenu">Thực đơn</a>
-          <a href="index.html#location" data-i18n="navRestaurants">Cơ sở</a>
+          <a href="index.html#location" data-i18n="navRestaurants">Hệ thống</a>
           <a href="index.html#about" data-i18n="navAbout">Về Mugi</a>
         </div>
         <div class="right">
@@ -297,7 +297,7 @@
           <nav class="fnav">
             <a href="index.html#menu" data-i18n="navMenu">Thực đơn</a>
             <a href="index.html#promotion" data-i18n="navPromotions">Tin tức & Ưu đãi</a>
-            <a href="index.html#location" data-i18n="navRestaurants">Cơ sở</a>
+            <a href="index.html#location" data-i18n="navRestaurants">Hệ thống</a>
             <a href="index.html#careers" data-i18n="navCareers">Tuyển dụng</a>
             <a href="index.html#about" data-i18n="navAbout">Về Mugi</a>
             <a href="index.html#contact" data-i18n="navContact">Liên hệ</a>
@@ -318,6 +318,7 @@
             <a class="zalo" href="" data-social="zalo" hidden target="_blank" rel="noopener" aria-label="Zalo">Zalo</a>
             <a href="" data-social="instagram" hidden target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".9" fill="currentColor" stroke="none"/></svg></a>
             <a href="" data-social="tiktok" hidden target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 3c.3 2.2 1.6 3.6 3.8 3.8v2.6c-1.4.1-2.6-.3-3.8-1.1v5.6c0 3.4-2.6 5.9-5.8 5.9a5.7 5.7 0 0 1-1-11.4v2.7a3 3 0 1 0 2.1 2.9V3h2.7Z"/></svg></a>
+            <a href="" data-social="threads" hidden target="_blank" rel="noopener" aria-label="Threads"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M17.6 8.4C16.7 5.6 14.6 4 11.9 4 7.6 4 5 7.3 5 12s2.6 8 6.9 8c3.4 0 5.9-2 5.9-4.8 0-2.6-2.1-4.2-5-4.2-2.2 0-3.6 1.1-3.6 2.6 0 1.4 1.2 2.4 2.8 2.4 2.5 0 3.7-2 3.7-5.4"/></svg></a>
             <a href="" data-social="youtube" hidden target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.6 2.6 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4a2.6 2.6 0 0 0-1.8 1.8C2 8.8 2 12 2 12s0 3.2.4 4.8a2.6 2.6 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.6 2.6 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8ZM10 15V9l5.2 3L10 15Z"/></svg></a>
           </div>
         </div>
@@ -352,7 +353,7 @@
   if (LANGS.indexOf(params.get('lang')) !== -1) language = params.get('lang');
   var translations = {
     vi: {
-      navHome: 'Trang chủ', tagline: 'Hương vị Nhật Bản\ntrong từng khoảnh khắc', navAbout: 'Về Mugi', navRestaurants: 'Cơ sở', bookByPhone: 'Đặt bàn qua điện thoại', openDaily: 'Mở cửa hằng ngày', language: 'Ngôn ngữ', explore: 'Khám phá', info: 'Thông tin', connect: 'Kết nối', navMenu: 'Thực đơn', navLocations: 'Liên hệ', navPromotions: 'Tin tức & Ưu đãi', navCareers: 'Tuyển dụng', navContact: 'Liên hệ', navReserve: 'Đặt bàn',
+      navHome: 'Trang chủ', tagline: 'Hương vị Nhật Bản\ntrong từng khoảnh khắc', navAbout: 'Về Mugi', navRestaurants: 'Hệ thống', bookByPhone: 'Đặt bàn qua điện thoại', openDaily: 'Mở cửa hằng ngày', language: 'Ngôn ngữ', explore: 'Khám phá', info: 'Thông tin', connect: 'Kết nối', navMenu: 'Thực đơn', navLocations: 'Liên hệ', navPromotions: 'Tin tức & Ưu đãi', navCareers: 'Tuyển dụng', navContact: 'Liên hệ', navReserve: 'Đặt bàn',
       heroTitle: 'Đặt bàn', heroMessage: 'Bàn được giữ ngay khi bạn gửi. Nhà hàng sẽ gửi link để bạn xác nhận.',
       fullShort: 'hết bàn · xin chờ', joinWaitlist: 'Vào danh sách chờ', waitTitle: 'Đã vào danh sách chờ', waitBody: '{name}, giờ {time} ngày {day} tại {branch} đã hết bàn. Bạn đang trong danh sách chờ cho {party} khách; nhà hàng sẽ liên hệ qua {via} nếu có bàn trống.', orWait: 'Hoặc vào danh sách chờ cho giờ {time}.', viaCall: 'điện thoại', viaSms: 'tin nhắn SMS', viaZalo: 'Zalo', err_full: 'Giờ này đã hết bàn.', freeAt: 'Còn bàn lúc: {times}.', noneFree: 'Ngày này đã kín bàn. Vui lòng chọn ngày khác hoặc gọi chi nhánh.',
       heldBody: '{name}, bàn cho {party} khách tại {branch} lúc {time} ngày {day} đã được giữ. Nhà hàng sẽ liên hệ qua {via} để xác nhận.',

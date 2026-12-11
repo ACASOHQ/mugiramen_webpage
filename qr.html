@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Mã QR thực đơn | Mugi Ramen &amp; Izakaya</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<style>
+  :root { --paper: #f6f1e8; --ink: #2b211b; --accent: #8e2b22; --line: #d6cab6; --muted: #6f6257; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: "Be Vietnam Pro", system-ui, sans-serif; }
+  .bar { max-width: 1040px; margin: 0 auto; padding: 24px 16px 8px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; }
+  .bar h1 { font-family: "Shippori Mincho", serif; font-size: 24px; margin: 0; }
+  .bar p { margin: 4px 0 0; color: var(--muted); font-size: 14px; }
+  .bar button { font: 600 14px inherit; font-family: inherit; background: var(--accent); color: #fff; border: 0; min-height: 44px; padding: 0 20px; cursor: pointer; }
+  .sheet { max-width: 1040px; margin: 0 auto; padding: 16px; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+  .card { background: #fff; border: 1px solid var(--line); padding: 28px 24px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 10px; break-inside: avoid; }
+  .logo { font-family: "Shippori Mincho", serif; font-size: 30px; letter-spacing: .2em; margin: 0; }
+  .kick { color: var(--accent); font-size: 12px; letter-spacing: .14em; text-transform: uppercase; }
+  .card img { width: 200px; height: 200px; display: block; margin: 8px 0; }
+  .card h2 { font-size: 18px; margin: 0; }
+  .card p { margin: 0; font-size: 13px; color: var(--muted); line-height: 1.5; }
+  .url { font-size: 11px; color: var(--muted); word-break: break-all; }
+  @media print {
+    body { background: #fff; }
+    .bar { display: none; }
+    .sheet { padding: 0; grid-template-columns: repeat(3, 1fr); gap: 8mm; }
+    .card { border-color: #999; }
+  }
+</style>
+</head>
+<body>
+  <div class="bar">
+    <div>
+      <h1>Mã QR thực đơn tại bàn</h1>
+      <p>Khách quét mã để mở thực đơn của đúng cơ sở. In và đặt trên bàn.</p>
+    </div>
+    <button type="button" onclick="window.print()">In mã QR</button>
+  </div>
+  <main class="sheet">
+    <section class="card">
+      <p class="logo">MUGI</p>
+      <span class="kick">Quét để xem thực đơn · Scan for menu</span>
+      <img src="assets/qr/menu-mon-city.svg" alt="Mã QR thực đơn Mon City, Hàm Nghi">
+      <h2>Mon City, Hàm Nghi</h2>
+      <p>Chọn món và gọi nhân viên để đặt món.<br>Choose your dishes, then call our staff to order.</p>
+      <span class="url">mugiramen.netlify.app/?branch=mon-city</span>
+    </section>
+    <section class="card">
+      <p class="logo">MUGI</p>
+      <span class="kick">Quét để xem thực đơn · Scan for menu</span>
+      <img src="assets/qr/menu-golden-palace.svg" alt="Mã QR thực đơn Golden Palace, Mễ Trì">
+      <h2>Golden Palace, Mễ Trì</h2>
+      <p>Chọn món và gọi nhân viên để đặt món.<br>Choose your dishes, then call our staff to order.</p>
+      <span class="url">mugiramen.netlify.app/?branch=golden-palace</span>
+    </section>
+    <section class="card">
+      <p class="logo">MUGI</p>
+      <span class="kick">Quét để xem thực đơn · Scan for menu</span>
+      <img src="assets/qr/menu-phan-chu-trinh.svg" alt="Mã QR thực đơn Phan Chu Trinh">
+      <h2>Phan Chu Trinh</h2>
+      <p>Chọn món và gọi nhân viên để đặt món.<br>Choose your dishes, then call our staff to order.</p>
+      <span class="url">mugiramen.netlify.app/?branch=phan-chu-trinh</span>
+    </section>
+  </main>
+</body>
+</html>

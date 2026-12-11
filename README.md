@@ -28,6 +28,15 @@ under `/site/` and commits content changes here.
 - The menu is shared by the three branches. A dish's `at.<branch>` entry
   either hides it at that branch (`{ "hidden": true }`) or overrides fields
   there (`price`, `nameVi`, `photo`, …).
+- Dishes marked `featured` show as "Bán chạy" (best seller), both tagged in
+  their category and in a strip at the top of the menu. Clicking a dish opens
+  its flavour description (`descVi` / `desc`).
+- Each branch can list `delivery` links (`grab`, `shopeefood`, `capichi`,
+  `deliveryk`) and up to three `photos`; both show on its card in the
+  "Hệ thống" tab, and the delivery links also show on the menu.
+- `index.html?branch=<slug>` opens that branch's menu. `qr.html` is a
+  printable sheet of the table QR codes (`assets/qr/menu-<slug>.svg`) that
+  point there; regenerate them if the site moves to another domain.
 - `index.html?preview` accepts unpublished content from the admin portal
   (same address only) for its live preview.
 
