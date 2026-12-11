@@ -310,15 +310,17 @@
                   </sc-for>
                 </div>
               </sc-if>
-              <sc-if value="{{ loc.hasPhotos }}" hint-placeholder-val="{{ false }}">
-                <div class="lgal">
-                  <sc-for list="{{ loc.pics }}" as="ph" hint-placeholder-count="3">
-                    <img src="{{ ph.src }}" alt="{{ ph.alt }}" loading="lazy">
-                  </sc-for>
-                </div>
-              </sc-if>
             </div>
-            <iframe class="map" src="{{ loc.mapSrc }}" title="{{ loc.short }}" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <div class="lside">
+                <sc-if value="{{ loc.hasPhotos }}" hint-placeholder-val="{{ false }}">
+                  <div class="lgal">
+                    <sc-for list="{{ loc.pics }}" as="ph" hint-placeholder-count="3">
+                      <img src="{{ ph.src }}" alt="{{ ph.alt }}" loading="lazy">
+                    </sc-for>
+                  </div>
+                </sc-if>
+              <iframe class="map" src="{{ loc.mapSrc }}" title="{{ loc.short }}" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
           </article>
         </sc-for>
 
